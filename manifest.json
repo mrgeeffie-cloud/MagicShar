@@ -1,11 +1,11 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
+  "name": "Шар",
+  "short_name": "Шар",
+  "start_url": "./index.html",
   "display": "standalone",
-  "name": "mrgeeffie-cloud.github",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "mrgeeffie-cloud.github",
-  "start_url": "/",
-  "theme_color": "#ffffff"
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
 }
